@@ -1,0 +1,30 @@
+export const techLogos: Record<string, { logo: string; color: string; logoLight?: string }> = {
+  "Next.js": {
+    logo: "/images/tech/nextjs.svg",
+    logoLight: "/images/tech/nextjs-light.svg",
+    color: "#ffffff",
+  },
+  React: { logo: "/images/tech/react.svg", color: "#61DAFB" },
+  TypeScript: { logo: "/images/tech/typescript.svg", color: "#3178C6" },
+  MUI: { logo: "/images/tech/mui.svg", color: "#007FFF" },
+  "Framer Motion": { logo: "/images/tech/framer-motion.svg", color: "#FF4D9A" },
+  "Node.js": { logo: "/images/tech/nodejs.svg", color: "#339933" },
+  Firebase: { logo: "/images/tech/firebase.svg", color: "#FFCA28" },
+  SQL: { logo: "/images/tech/sql.svg", color: "#336791" },
+  Vercel: {
+    logo: "/images/tech/vercel.svg",
+    logoLight: "/images/tech/vercel-light.svg",
+    color: "#ffffff",
+  },
+  PayPal: { logo: "/images/tech/paypal.svg", color: "#003087" },
+  Stripe: { logo: "/images/tech/stripe.svg", color: "#635BFF" },
+  Git: { logo: "/images/tech/git.svg", color: "#F05032" },
+  GitHub: {
+    logo: "/images/tech/github.svg",
+    logoLight: "/images/tech/github-light.svg",
+    color: "#ffffff",
+  },
+  Postman: { logo: "/images/tech/postman.svg", color: "#FF6C37" },
+  Supabase: { logo: "/images/tech/supabase.svg", color: "#3ECF8E" },
+  IA: { logo: "/images/tech/ai.svg", color: "#A78BFA" },
+};

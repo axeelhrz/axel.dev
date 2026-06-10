@@ -1,0 +1,61 @@
+export const siteEs = {
+  meta: {
+    title: "Axel Hernández — Full Stack Developer | AXEL.DEV",
+    description:
+      "Desarrollo plataformas SaaS, sistemas empresariales, automatizaciones e integraciones modernas para empresas, startups y emprendedores.",
+    ogTitle: "Axel Hernández — Desarrollo SaaS y Sistemas Empresariales",
+  },
+  brand: {
+    title: "Full Stack Developer",
+    subtitle:
+      "Desarrollo plataformas SaaS, sistemas empresariales, automatizaciones e integraciones modernas para empresas, startups y emprendedores.",
+    tagline:
+      "Desarrollando productos digitales modernos para empresas y emprendedores.",
+    availability: "Disponible para proyectos",
+  },
+  nav: {
+    home: "Inicio",
+    experience: "Experiencia",
+    projects: "Proyectos",
+    services: "Servicios",
+    technologies: "Tecnologías",
+    contact: "Contacto",
+  },
+  footer: {
+    navigation: "Navegación",
+    contact: "Contacto",
+    writeMe: "Escribirme",
+    backToTop: "Volver arriba",
+    rights: "Todos los derechos reservados.",
+  },
+  common: {
+    email: "Correo",
+    github: "GitHub",
+    linkedin: "LinkedIn",
+    location: "Uruguay",
+    remote: "Remoto",
+    navigation: "Navegación",
+    closeMenu: "Cerrar menú",
+    openMenu: "Abrir menú",
+    requestQuote: "Solicitar presupuesto",
+    sendMessage: "Enviar mensaje",
+    whatsapp: "Escribir por WhatsApp",
+    stackMain: "Stack principal",
+    goTo: "Ir a",
+    goHome: "Ir al inicio",
+    toggleTheme: "Cambiar tema",
+    whatsappAria: "Contactar por WhatsApp al",
+    prevScreenshot: "Captura anterior",
+    nextScreenshot: "Siguiente captura",
+    viewScreenshot: "Ver",
+    visitPlatform: "Visitar plataforma",
+    visit: "Visitar",
+  },
+  api: {
+    rateLimit: "Demasiadas solicitudes. Intenta más tarde.",
+    invalidData: "Datos inválidos",
+    emailNotConfigured: "Servicio de email no configurado",
+    sendFailed: "Error al enviar el email",
+    serverError: "Error interno del servidor",
+  },
+} as const;
